@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <title>あいずカメラ</title>
+    <link rel="icon" href="data:," />
+    <script type="module" crossorigin src="./assets/index-CcvDqRYJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BmSbaZP5.css">
+  </head>
+  <body>
+    <main id="app" data-mode="idle">
+      <h1><span>あいず</span><span>カメラ</span></h1>
+      <div class="frame">
+        <canvas id="stage" width="640" height="480" role="img" aria-label="カメラの映像"></canvas>
+        <button id="start" type="button">カメラをつける</button>
+        <span id="count" aria-hidden="true"></span>
+      </div>
+      <p id="status" role="status">映像は、この端末の外に送りません</p>
+      <div class="controls">
+        <div class="shutter" aria-hidden="true"><div id="glyph"></div></div>
+        <button id="teach" type="button" disabled>ポーズを教える</button>
+      </div>
+      <div class="options">
+        <label>判定 <span>ゆるい</span><input id="strict" type="range" min="0" max="4" step="1" value="2" aria-label="判定のきびしさ" /><span>きびしい</span></label>
+        <label><input id="keep-shape" type="checkbox" checked />手の形も写真に残す</label>
+      </div>
+    </main>
+    <section id="poster" aria-label="撮った写真"></section>
+    <dialog id="viewer" aria-label="撮った写真">
+      <img id="viewer-image" alt="撮った写真" />
+      <div class="actions">
+        <button id="save" type="button">保存</button>
+        <button id="share" type="button">共有</button>
+        <button id="remove" type="button">消す</button>
+        <button id="close" type="button">とじる</button>
+      </div>
+    </dialog>
+  </body>
+</html>
